@@ -1,0 +1,12 @@
+2026-12-09
+
+05:29
+EURUSD scanned
+GBPUSD scanned
+USDCAD scanned
+0 signals
+feed error: USDJPY
+feed error: AUDUSD
+feed error: USDCHF
+feed error: NZDUSD
+--------------------------------
