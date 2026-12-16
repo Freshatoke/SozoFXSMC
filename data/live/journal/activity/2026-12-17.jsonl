@@ -1,0 +1,8 @@
+{"type": "scan", "symbol": "EURUSD", "candles_processed": 117, "ts": "2026-12-16T23:30:55.948163+00:00", "run_id": "49932088781"}
+{"type": "scan", "symbol": "GBPUSD", "candles_processed": 60, "ts": "2026-12-16T23:31:11.790910+00:00", "run_id": "49932088781"}
+{"type": "scan", "symbol": "USDJPY", "candles_processed": 119, "ts": "2026-12-16T23:31:57.549024+00:00", "run_id": "49932088781"}
+{"type": "scan", "symbol": "AUDUSD", "candles_processed": 60, "ts": "2026-12-16T23:32:47.019672+00:00", "run_id": "49932088781"}
+{"type": "scan", "symbol": "USDCHF", "candles_processed": 60, "ts": "2026-12-16T23:33:07.745390+00:00", "run_id": "49932088781"}
+{"type": "feed_error", "symbol": "USDCAD", "detail": "Dukascopy poll failed for USDCAD: every hour in the window errored, last error: Failed to download https://datafeed.dukascopy.com/datafeed/USDCAD/2026/11/16/22h_ticks.bi5: HTTP Error 503: Service Unavailable", "ts": "2026-12-16T23:33:25.953707+00:00", "run_id": "49932088781"}
+{"type": "feed_error", "symbol": "NZDUSD", "detail": "Dukascopy poll failed for NZDUSD: every hour in the window errored, last error: Failed to download https://datafeed.dukascopy.com/datafeed/NZDUSD/2026/11/16/22h_ticks.bi5: HTTP Error 503: Service Unavailable", "ts": "2026-12-16T23:33:59.088462+00:00", "run_id": "49932088781"}
+{"type": "cycle_summary", "workflow_status": "success", "runtime_seconds": 214.35, "symbols_scanned": ["EURUSD", "GBPUSD", "USDJPY", "AUDUSD", "USDCHF"], "candles_processed": 416, "signals_detected": 0, "approved": 0, "rejected": 0, "notifications_sent": 0, "memory_mb": 170.8, "workflow_name": "Telegram Scan (Temporary)", "ts": "2026-12-16T23:33:59.089232+00:00", "run_id": "49932088781"}
