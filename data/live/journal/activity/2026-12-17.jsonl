@@ -22,3 +22,11 @@
 {"type": "scan", "symbol": "USDCAD", "candles_processed": 120, "ts": "2026-12-17T10:23:47.563664+00:00", "run_id": "50030247856"}
 {"type": "feed_error", "symbol": "NZDUSD", "detail": "Dukascopy poll failed for NZDUSD: every hour in the window errored, last error: Failed to download https://datafeed.dukascopy.com/datafeed/NZDUSD/2026/11/17/09h_ticks.bi5: HTTP Error 503: Service Unavailable", "ts": "2026-12-17T10:23:52.229861+00:00", "run_id": "50030247856"}
 {"type": "cycle_summary", "workflow_status": "success", "runtime_seconds": 170.99, "symbols_scanned": ["EURUSD", "GBPUSD", "USDJPY", "AUDUSD", "USDCHF", "USDCAD"], "candles_processed": 660, "signals_detected": 0, "approved": 0, "rejected": 0, "notifications_sent": 0, "memory_mb": 176.9, "workflow_name": "Telegram Scan (Temporary)", "ts": "2026-12-17T10:23:52.230586+00:00", "run_id": "50030247856"}
+{"type": "scan", "symbol": "EURUSD", "candles_processed": 120, "ts": "2026-12-17T16:44:58.339123+00:00", "run_id": "50104517083"}
+{"type": "scan", "symbol": "GBPUSD", "candles_processed": 120, "ts": "2026-12-17T16:45:37.376234+00:00", "run_id": "50104517083"}
+{"type": "scan", "symbol": "USDJPY", "candles_processed": 120, "ts": "2026-12-17T16:46:16.374221+00:00", "run_id": "50104517083"}
+{"type": "scan", "symbol": "AUDUSD", "candles_processed": 120, "ts": "2026-12-17T16:47:14.303184+00:00", "run_id": "50104517083"}
+{"type": "scan", "symbol": "USDCHF", "candles_processed": 120, "ts": "2026-12-17T16:48:02.559637+00:00", "run_id": "50104517083"}
+{"type": "scan", "symbol": "USDCAD", "candles_processed": 120, "ts": "2026-12-17T16:48:37.624554+00:00", "run_id": "50104517083"}
+{"type": "scan", "symbol": "NZDUSD", "candles_processed": 120, "ts": "2026-12-17T16:48:50.554864+00:00", "run_id": "50104517083"}
+{"type": "cycle_summary", "workflow_status": "success", "runtime_seconds": 304.5, "symbols_scanned": ["EURUSD", "GBPUSD", "USDJPY", "AUDUSD", "USDCHF", "USDCAD", "NZDUSD"], "candles_processed": 840, "signals_detected": 0, "approved": 0, "rejected": 0, "notifications_sent": 0, "memory_mb": 187.3, "workflow_name": "Telegram Scan (Temporary)", "ts": "2026-12-17T16:48:50.555656+00:00", "run_id": "50104517083"}
