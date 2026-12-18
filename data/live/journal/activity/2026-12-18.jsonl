@@ -14,3 +14,11 @@
 {"type": "feed_error", "symbol": "USDCAD", "detail": "Dukascopy probe failed: Failed to download https://datafeed.dukascopy.com/datafeed/EURUSD/2026/11/18/02h_ticks.bi5: HTTP Error 503: Service Unavailable", "ts": "2026-12-18T04:07:42.211050+00:00", "run_id": "50222042322"}
 {"type": "feed_error", "symbol": "NZDUSD", "detail": "Dukascopy probe failed: Failed to download https://datafeed.dukascopy.com/datafeed/EURUSD/2026/11/18/02h_ticks.bi5: HTTP Error 503: Service Unavailable", "ts": "2026-12-18T04:07:43.087441+00:00", "run_id": "50222042322"}
 {"type": "cycle_summary", "workflow_status": "success", "runtime_seconds": 83.71, "symbols_scanned": [], "candles_processed": 0, "signals_detected": 0, "approved": 0, "rejected": 0, "notifications_sent": 0, "memory_mb": 157.9, "workflow_name": "Telegram Scan (Temporary)", "ts": "2026-12-18T04:07:43.088078+00:00", "run_id": "50222042322"}
+{"type": "feed_error", "symbol": "EURUSD", "detail": "Dukascopy probe failed: Failed to download https://datafeed.dukascopy.com/datafeed/EURUSD/2026/11/18/08h_ticks.bi5: <urlopen error timed out>", "ts": "2026-12-18T10:29:40.858979+00:00", "run_id": "50276223227"}
+{"type": "scan", "symbol": "GBPUSD", "candles_processed": 60, "ts": "2026-12-18T10:31:51.031244+00:00", "run_id": "50276223227"}
+{"type": "scan", "symbol": "USDJPY", "candles_processed": 120, "ts": "2026-12-18T10:32:44.085446+00:00", "run_id": "50276223227"}
+{"type": "scan", "symbol": "AUDUSD", "candles_processed": 120, "ts": "2026-12-18T10:33:28.589268+00:00", "run_id": "50276223227"}
+{"type": "scan", "symbol": "USDCHF", "candles_processed": 120, "ts": "2026-12-18T10:33:45.573619+00:00", "run_id": "50276223227"}
+{"type": "scan", "symbol": "USDCAD", "candles_processed": 120, "ts": "2026-12-18T10:33:54.932354+00:00", "run_id": "50276223227"}
+{"type": "scan", "symbol": "NZDUSD", "candles_processed": 120, "ts": "2026-12-18T10:33:59.183623+00:00", "run_id": "50276223227"}
+{"type": "cycle_summary", "workflow_status": "success", "runtime_seconds": 298.4, "symbols_scanned": ["GBPUSD", "USDJPY", "AUDUSD", "USDCHF", "USDCAD", "NZDUSD"], "candles_processed": 660, "signals_detected": 0, "approved": 0, "rejected": 0, "notifications_sent": 0, "memory_mb": 178.9, "workflow_name": "Telegram Scan (Temporary)", "ts": "2026-12-18T10:33:59.184294+00:00", "run_id": "50276223227"}
